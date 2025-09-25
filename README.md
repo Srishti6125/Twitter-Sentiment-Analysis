@@ -38,30 +38,16 @@ We aim to classify tweets into three sentiments:
 
 ## 🛠️ Tech Stack  
 
-**Programming Language**  
-- Python 3.x  
-
-**Machine Learning / Deep Learning Frameworks**  
-- TensorFlow / Keras → LSTM model, embeddings, training  
-- Scikit-learn → train-test split, metrics, class weights  
-
-**Data Handling & Processing**  
-- Pandas → dataset loading & manipulation  
-- NumPy → numerical operations  
-- Regex (re) → text cleaning & preprocessing  
-
-**Visualization**  
-- Matplotlib → plotting performance metrics  
-- Seaborn → confusion matrix visualization  
-
-**Model Utilities**  
-- Tokenizer & Pad Sequences (Keras) → text preprocessing  
-- EarlyStopping (Keras) → avoid overfitting  
-- to_categorical (Keras) → one-hot encoding labels  
-
-**Environment & Tools**  
-- Jupyter Notebook / Google Colab → experimentation  
-- Git & GitHub → version control & project hosting  
+| Category              | Tools / Libraries Used |
+|-----------------------|-------------------------|
+| **Language**          | Python 3.x |
+| **Deep Learning**     | TensorFlow / Keras |
+| **ML Utilities**      | Scikit-learn |
+| **Data Handling**     | Pandas, NumPy |
+| **Preprocessing**     | Regex, Keras Tokenizer & Pad Sequences |
+| **Visualization**     | Matplotlib, Seaborn |
+| **Dev Environment**   | Jupyter Notebook / Google Colab |
+| **Version Control**   | Git & GitHub | 
 
 ---
 
